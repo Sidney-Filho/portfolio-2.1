@@ -8,7 +8,7 @@ export const DATA = {
   location: "Braga, Portugal",
   locationLink: "https://www.google.com/maps/place/braga",
   description:
-    "Full-Stack Developer | AI & Automation Solutions | FastAPI, React, LLMs, LangChain, Azure OCR",
+    "Full-Stack AI Developer · LLM Apps, Agents & RAG · Python, FastAPI, LangChain, Next.js",
   summary:
     "Full-Stack Developer specialized in AI-powered automation systems. I build applications that reduce manual work, optimize business workflows, and integrate LLM-based intelligence using React, Next.js, FastAPI, SQL Server/PostgreSQL, and Azure AI. Previously AI Developer Intern at Oiko AI (2025), delivering production-ready automation tools and intelligent document processing solutions.",
   avatarUrl: "/me.jpg",
