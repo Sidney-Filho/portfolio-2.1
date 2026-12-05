@@ -73,7 +73,7 @@ export const DATA = {
       title: "AI Developer Intern",
       logoUrl: "/oiko.jpg",
       start: "Fev 2025",
-      end: "Sep 2025",
+      end: "Nov 2025",
       description:
         "Built AI-powered automation systems for enterprise workflows as an AI Developer Intern at Oiko AI. Designed and implemented LLM agents using LangChain and LangSmith to analyze documents, automate manual processes, and generate structured reports from PDFs and Excel files. Integrated Azure OCR for intelligent document processing, developed FastAPI microservices, and built full-stack dashboards with React and Next.js to deliver production-ready internal tools. Maintained and extended .NET Core systems with SQL Server and PostgreSQL backends.",
     },
