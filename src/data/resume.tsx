@@ -147,52 +147,5 @@ export const DATA = {
       video:
         "",
     },
-    {
-      title: "React E-commerce",
-      href: "https://e-commerce-react-1.vercel.app/",
-      dates: "Oct 2024 - Nov 2024",
-      active: true,
-      description:
-        "E-commerce Platform (In Development)A modern online shopping platform currently under development, featuring product catalog, cart management system, and user authentication interface. The project demonstrates full-stack development skills with a focus on responsive design and user experience. Core functionalities are being refined and integrated for production readiness.",
-      technologies: [
-        "React",
-        "Typescript",
-        "TailwindCSS",
-        "PHP",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://e-commerce-react-1.vercel.app/",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/ecommerce.png",
-      video:
-        "",
-    },
-    {
-      title: "React To-Do List",
-      href: "https://todo-list-react-02.vercel.app/",
-      dates: "Jun 2024 - Jul 2024",
-      active: true,
-      description:
-        "TodoList Application A task management app built with React featuring full CRUD operations. Users can create, read, update, and delete tasks with a clean and intuitive interface.",
-      technologies: [
-        "React",
-        "Typescript",
-        "TailwindCSS",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://todo-list-react-02.vercel.app/",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/todo.png",
-      video:
-        "",
-    },
   ],
 } as const;
